@@ -1,0 +1,21 @@
+{
+  "budgets": [
+    {"name": "monthly-prod", "amount": 500.0, "state": "ACTIVE",
+     "alert_rules": [
+       {"threshold_percent": 100, "type": "ACTUAL",
+        "recipients": ["finops@example.com"]},
+       {"threshold_percent": 90, "type": "FORECAST", "recipients": []}
+     ],
+     "notifications_topic": "ocid1.onstopic.oc1..budget-alerts"},
+    {"name": "sandbox-spend", "amount": 50.0, "state": "ACTIVE",
+     "alert_rules": [], "notifications_topic": null},
+    {"name": "legacy-2024", "amount": 1200.0, "state": "INACTIVE",
+     "alert_rules": [], "notifications_topic": null},
+    {"name": "data-platform", "amount": 800.0, "state": "ACTIVE",
+     "alert_rules": [
+       {"threshold_percent": 80, "type": "ACTUAL",
+        "recipients": ["data-oncall@example.com"]}
+     ],
+     "notifications_topic": null}
+  ]
+}
