@@ -1,0 +1,16 @@
+{
+  "budgets": [
+    {"name": "monthly-prod", "amount": 500.0, "state": "ACTIVE",
+     "alert_rules": [
+       {"threshold_percent": 80, "type": "ACTUAL",
+        "recipients": ["finops@example.com"]},
+       {"threshold_percent": 100, "type": "ACTUAL",
+        "recipients": ["finops@example.com"]},
+       {"threshold_percent": 95, "type": "FORECAST",
+        "recipients": ["finops@example.com"]}
+     ],
+     "notifications_topic": "ocid1.onstopic.oc1..budget-alerts"},
+    {"name": "legacy-2024", "amount": 1200.0, "state": "INACTIVE",
+     "alert_rules": [], "notifications_topic": null}
+  ]
+}
